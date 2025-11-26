@@ -1,0 +1,41 @@
+import Nothing
+import Voice
+
+class Human(Nothing, Nothing2){
+    Nose nose
+    Hand[2] hands
+    Leg[4] legs
+    int calories
+    bool isHungryq
+    Food newFood
+    Nose nose
+    def int speak(Nose cock, int b){
+        Voice voice
+        print(legs[7])
+        return voice
+    }
+    def Human (Nose n,float ccccc){
+        int cock=speak(n,ccccc)
+        self.nose = cock
+    }
+
+
+
+    def void main(){
+
+    }
+
+
+    def void eat(Food food, Food c){
+        Nose b
+        int g
+        speak(c,b)
+        calories += c
+        newFood = food
+        Drink water
+        while(self.isHungry){
+            Food newFood = Food()
+            self.isHungry = self.checkIsHungry()
+        }
+    }
+}

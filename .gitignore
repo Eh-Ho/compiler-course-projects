@@ -1,0 +1,22 @@
+# Java class files (compiled bytecode)
+*.class
+
+# Log files
+*.log
+
+# Mac system files
+.DS_Store
+__MACOSX/
+
+# IDE settings (IntelliJ, Eclipse, VS Code)
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+out/
+
+# Local history
+.history/
